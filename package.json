@@ -1,0 +1,29 @@
+{
+  "name": "bsun-calculator",
+  "version": "1.0.0",
+  "description": "A fullscreen scientific calculator desktop app.",
+  "main": "main.js",
+  "author": "Bisan Subba",
+  "copyright": "Copyright © Bisan 2026",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "mathjs": "^12.4.1"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.bisan.bsuncalculator",
+    "productName": "Bsun Calculator",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
